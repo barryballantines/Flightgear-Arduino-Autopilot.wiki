@@ -4,4 +4,4 @@ The goal: Build a real Autopilot that is connected to Flightgear
 
 ## The Developer Blog
 
-[[2017-05-09 First draft AutoPilot library]]
+[[20170509 First draft AutoPilot library]]
