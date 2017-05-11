@@ -1,0 +1,1 @@
+[[https://github.com/barryballantines/Flightgear-Arduino-Autopilot/blob/master/documentation/7-segment-shift-register-layout.png|alt=7-segment shift-register layout]]
