@@ -8,7 +8,7 @@ For my implementation I decided to use a straight forward mapping: `Q0 -> a, Q1 
 
 With 8 segments of the LED display, the data which needs to be send to the shift register for displaying a single digit fits perfectly into one byte. The bit order of this byte is actually what is determined by the pin-to-pin mapping of the LED display and the shift register:
 
-If we want to display the decimal point, we need to have a `HIGH` state on the output pin `Q7` of our shift register (after the latch pin has been activated). `Q7` is the last output pin of the register, so the bit for the decimal point needs to be send first. If we write the data byte with the least significant bit first (LSBF) method, the data byte will look be `B00000001`. For the digit `1` we have to activate segment `b` and `c`, therefore the byte will be `B01100000` and so on.
+If we want to display the decimal point, we need to have a `HIGH` state on the output pin `Q7` of our shift register (after the latch pin has been activated). `Q7` is the last output pin of the register, so the bit for the decimal point needs to be send first. If we write the data byte with the least significant bit first (LSBFIRST) method, the data byte will look be `B00000001`. For the digit `1` we have to activate segment `b` and `c`, therefore the byte will be `B01100000` and so on.
 
 Here is the code for rendering all digits and also SPACE, `-` and `.`:
 
