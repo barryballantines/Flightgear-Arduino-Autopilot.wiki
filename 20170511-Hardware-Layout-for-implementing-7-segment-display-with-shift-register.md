@@ -1,6 +1,6 @@
 # Hardware: Layout for the 7-segment display with shift register
 
-[[https://github.com/barryballantines/Flightgear-Arduino-Autopilot/blob/master/documentation/7-segment-shift-register-layout.png|alt=7-segment shift-register layout]]
+[[images/7-segment-shift-register-layout.png|alt=7-segment shift-register layout]]
 
 The implementation for driving digits to the shift register depends highly on the mapping of the output pins of the shift register `Q0, Q1, ..., Q7` to the segments of the LED display `a, b, c, ... g, DP`. 
 
